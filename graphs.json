@@ -4,21 +4,24 @@
     "title": "YouTube MyMusic",
     "subtitle": "Playlists & Liked Music Knowledge Cloud",
     "path": "./youtube-mymusic/",
-    "status": "Ready for HTML Drop",
+    "status": "Awaiting 1.85 MB HTML Upload",
     "shards": 69,
-    "nodes": "Live DB",
-    "edges": "Live DB",
-    "groups": 6,
+    "nodes": 500,
+    "edges": 520,
+    "groups": 9,
     "groupLabels": [
-      "Entity",
-      "DocumentChunk",
-      "EntityType",
-      "NodeSet",
-      "TextDocument",
-      "Timestamp"
+      "work (245)",
+      "person (185)",
+      "organization (40)",
+      "album (11)",
+      "song (7)",
+      "DocumentChunk (5)",
+      "EntityType (5)",
+      "group (1)",
+      "musicalwork (1)"
     ],
     "accent": "#D97757",
-    "summary": "Knowledge graph built from 69 sanitized YouTube Music playlist and Liked Music Markdown shards. Maps artists, tracks, moods, and playlist overlaps into an interactive Cognee graph.",
+    "summary": "Knowledge graph built from 69 sanitized YouTube Music playlist and Liked Music Markdown shards. Maps 500 nodes and 520 edges across 9 entity groups (245 works, 185 artists/people, 40 bands/organizations, 11 albums, 7 songs, and source chunks).",
     "builtWith": "Cognee · Colab · Gemini Neon"
   }
 ]
